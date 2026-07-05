@@ -1,6 +1,6 @@
 def cipher():
     
-    print('Caesar Cipher, by Al Sweigart al@inventwithpython.com')
+    
     choose = input('Do you want to (e)ncrypt or (d)ecrypt? ')
     
     ord_holder = 0
